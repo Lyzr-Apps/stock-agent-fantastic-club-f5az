@@ -1,0 +1,64 @@
+{
+  "agent_name": "Analysis Composer Agent",
+  "agent_id": "699f241fb803405c3b940627",
+  "description": "Takes raw research data and synthesizes a structured morning briefing with per-stock summaries, portfolio overview, risk alerts, and actionable buy/hold/sell signals",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "portfolio_overview": {
+        "overall_sentiment": "string",
+        "market_conditions": "string",
+        "total_stocks_analyzed": "string",
+        "bullish_count": "string",
+        "bearish_count": "string",
+        "neutral_count": "string"
+      },
+      "stock_analyses": [
+        {
+          "ticker": "string",
+          "current_price": "string",
+          "daily_change": "string",
+          "signal": "string",
+          "confidence": "string",
+          "reasoning": ["string"],
+          "risk_factors": ["string"],
+          "key_news_impact": "string"
+        }
+      ],
+      "risk_alerts": ["string"],
+      "action_items": ["string"],
+      "briefing_date": "string",
+      "briefing_summary": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "portfolio_overview": {
+        "overall_sentiment": "sample string",
+        "market_conditions": "sample string",
+        "total_stocks_analyzed": "sample string",
+        "bullish_count": "sample string",
+        "bearish_count": "sample string",
+        "neutral_count": "sample string"
+      },
+      "stock_analyses": [
+        {
+          "ticker": "sample string",
+          "current_price": "sample string",
+          "daily_change": "sample string",
+          "signal": "sample string",
+          "confidence": "sample string",
+          "reasoning": ["sample string"],
+          "risk_factors": ["sample string"],
+          "key_news_impact": "sample string"
+        }
+      ],
+      "risk_alerts": ["sample string"],
+      "action_items": ["sample string"],
+      "briefing_date": "sample string",
+      "briefing_summary": "sample string"
+    }
+  }
+}

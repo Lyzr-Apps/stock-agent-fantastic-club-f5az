@@ -1,0 +1,52 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Scheduler / Manual Trigger",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Stock Analysis Manager",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "research_agent",
+      "type": "Agent",
+      "label": "Market Research Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "composer_agent",
+      "type": "Agent",
+      "label": "Analysis Composer Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Email Delivery",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "manager_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "research_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "composer_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "output_node"
+    }
+  ]
+}

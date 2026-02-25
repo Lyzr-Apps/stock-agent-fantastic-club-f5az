@@ -1,0 +1,37 @@
+{
+  "agents": {
+    "market_research_agent": {
+      "agent_id": "699f241ff13aaac966413c7a",
+      "name": "Market Research Agent",
+      "type": "sub-agent",
+      "provider": "perplexity",
+      "model": "sonar-pro"
+    },
+    "analysis_composer_agent": {
+      "agent_id": "699f241fb803405c3b940627",
+      "name": "Analysis Composer Agent",
+      "type": "sub-agent",
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "stock_analysis_manager": {
+      "agent_id": "699f244ed0323866e4581dd7",
+      "name": "Stock Analysis Manager",
+      "type": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "has_gmail": true,
+      "managed_agents": [
+        "699f241ff13aaac966413c7a",
+        "699f241fb803405c3b940627"
+      ]
+    }
+  },
+  "scheduler": {
+    "schedule_id": "699f2453399dfadeac398da4",
+    "agent_id": "699f244ed0323866e4581dd7",
+    "cron_expression": "0 7 * * 1-5",
+    "timezone": "America/New_York",
+    "is_active": false
+  }
+}

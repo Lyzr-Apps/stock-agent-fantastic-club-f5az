@@ -1,0 +1,88 @@
+{
+  "agent_name": "Stock Analysis Manager",
+  "agent_id": "699f244ed0323866e4581dd7",
+  "description": "Coordinates the research and composition workflow, passes the user's watchlist to sub-agents, aggregates the final briefing, and ensures the email is sent via Gmail",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "status": "string",
+      "stocks_analyzed": [
+        "string"
+      ],
+      "portfolio_overview": {
+        "overall_sentiment": "string",
+        "bullish_count": "string",
+        "bearish_count": "string",
+        "neutral_count": "string"
+      },
+      "stock_analyses": [
+        {
+          "ticker": "string",
+          "current_price": "string",
+          "daily_change": "string",
+          "signal": "string",
+          "confidence": "string",
+          "reasoning": [
+            "string"
+          ],
+          "risk_factors": [
+            "string"
+          ]
+        }
+      ],
+      "risk_alerts": [
+        "string"
+      ],
+      "action_items": [
+        "string"
+      ],
+      "email_sent": "string",
+      "email_recipient": "string",
+      "briefing_date": "string",
+      "briefing_summary": "string",
+      "error_message": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "status": "sample string",
+      "stocks_analyzed": [
+        "sample string"
+      ],
+      "portfolio_overview": {
+        "overall_sentiment": "sample string",
+        "bullish_count": "sample string",
+        "bearish_count": "sample string",
+        "neutral_count": "sample string"
+      },
+      "stock_analyses": [
+        {
+          "ticker": "sample string",
+          "current_price": "sample string",
+          "daily_change": "sample string",
+          "signal": "sample string",
+          "confidence": "sample string",
+          "reasoning": [
+            "sample string"
+          ],
+          "risk_factors": [
+            "sample string"
+          ]
+        }
+      ],
+      "risk_alerts": [
+        "sample string"
+      ],
+      "action_items": [
+        "sample string"
+      ],
+      "email_sent": "sample string",
+      "email_recipient": "sample string",
+      "briefing_date": "sample string",
+      "briefing_summary": "sample string",
+      "error_message": "sample string"
+    }
+  }
+}

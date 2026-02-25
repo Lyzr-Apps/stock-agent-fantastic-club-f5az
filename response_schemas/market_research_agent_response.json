@@ -1,0 +1,54 @@
+{
+  "agent_name": "Market Research Agent",
+  "agent_id": "699f241ff13aaac966413c7a",
+  "description": "Searches the web for real-time stock prices, daily performance, key news, analyst sentiment, and technical indicators for each stock in the watchlist",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "stocks": [
+        {
+          "ticker": "string",
+          "current_price": "string",
+          "daily_change": "string",
+          "daily_change_percent": "string",
+          "volume": "string",
+          "fifty_two_week_high": "string",
+          "fifty_two_week_low": "string",
+          "rsi": "string",
+          "ma_50": "string",
+          "ma_200": "string",
+          "analyst_rating": "string",
+          "key_news": ["string"],
+          "significant_events": "string"
+        }
+      ],
+      "market_summary": "string",
+      "data_timestamp": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "stocks": [
+        {
+          "ticker": "sample string",
+          "current_price": "sample string",
+          "daily_change": "sample string",
+          "daily_change_percent": "sample string",
+          "volume": "sample string",
+          "fifty_two_week_high": "sample string",
+          "fifty_two_week_low": "sample string",
+          "rsi": "sample string",
+          "ma_50": "sample string",
+          "ma_200": "sample string",
+          "analyst_rating": "sample string",
+          "key_news": ["sample string"],
+          "significant_events": "sample string"
+        }
+      ],
+      "market_summary": "sample string",
+      "data_timestamp": "sample string"
+    }
+  }
+}
